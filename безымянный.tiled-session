@@ -1,0 +1,67 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "2map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "1map.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 320.3333333333333,
+                "y": 159.66666666666666
+            }
+        },
+        "2map.tmx": {
+            "scale": 1.5496875,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 322.6456946965114,
+                "y": 178.74571486186727
+            }
+        },
+        "3map.tmx": {
+            "scale": 1.5496875,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 320.06452913893935,
+                "y": 160.03226456946965
+            }
+        },
+        "Green Portal Sprite Sheet.tsx": {
+            "scaleInDock": 1
+        },
+        "nature-paltformer-tileset-16x16.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/user/PycharmProjects/platformer/maps",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 40,
+    "openFiles": [
+        "nature-paltformer-tileset-16x16.tsx",
+        "1map.tmx",
+        "2map.tmx",
+        "3map.tmx"
+    ],
+    "project": "безымянный.tiled-project",
+    "recentFiles": [
+        "nature-paltformer-tileset-16x16.tsx",
+        "1map.tmx",
+        "3map.tmx",
+        "2map.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 1
+}

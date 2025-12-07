@@ -1,0 +1,14 @@
+{
+  "enemies": [
+    {
+      "name": "Crab",
+      "start_pos": [9, 8],
+      "final_pos": [11, 8]
+    },
+    {
+      "name": "Crocodile",
+      "start_pos": [33, 6],
+      "final_pos": [36, 6]
+    }
+  ]
+}
